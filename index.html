@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Tic Tac Toe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="creator">Created by SHREYAS JADHAV</div>
+        <div class="theme-switch">
+            <button id="themeToggle">🌓 Toggle Theme</button>
+        </div>
+        <h1>Super Tic Tac Toe</h1>
+        
+        <div class="setup-screen" id="setupScreen">
+            <div class="player-setup">
+                <input type="text" id="player1Name" placeholder="Player X Name" maxlength="15">
+                <input type="text" id="player2Name" placeholder="Player O Name" maxlength="15">
+                <button id="startGameBtn">Start Game</button>
+            </div>
+        </div>
+
+        <div class="game-screen" id="gameScreen" style="display: none;">
+            <div class="game-info">
+                <div class="player-info">
+                    <div class="current-player" id="currentPlayer">Current Player: X</div>
+                </div>
+                <button id="restartBtn">Restart Game</button>
+            </div>
+            
+            <div class="main-board" id="superBoard"></div>
+        </div>
+
+        <div class="win-overlay" id="winOverlay">
+            <div class="win-message"></div>
+            <button id="playAgainBtn">Play Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
